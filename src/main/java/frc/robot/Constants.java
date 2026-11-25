@@ -33,21 +33,21 @@ public final class Constants {
 
     // SPARK MAX Driving CAN IDs
     public static final int kFrontLeftDrivingCanId = 1;
-    public static final int kFrontRightDrivingCanId = 4;
-    public static final int kRearLeftDrivingCanId = 10;
+    public static final int kFrontRightDrivingCanId = 3;
+    public static final int kRearLeftDrivingCanId = 5;
     public static final int kRearRightDrivingCanId = 7;
 
     // SPARK MAX Turning CAN IDs
     public static final int kFrontLeftTurningCanId = 2;
-    public static final int kFrontRightTurningCanId = 5;
-    public static final int kRearLeftTurningCanId = 11;
+    public static final int kFrontRightTurningCanId = 4;
+    public static final int kRearLeftTurningCanId = 6;
     public static final int kRearRightTurningCanId = 8;
 
     // Talon SRX Turning Encoder CAN IDs
-    public static final int kFrontLeftEncoderTalonCanId = 3;
-    public static final int kFrontRightEncoderTalonCanId = 6;
-    public static final int kRearLeftEncoderTalonCanId = 12;
-    public static final int kRearRightEncoderTalonCanId = 9;
+    public static final int kFrontLeftEncoderTalonCanId = 60;
+    public static final int kFrontRightEncoderTalonCanId = 61;
+    public static final int kRearLeftEncoderTalonCanId = 62;
+    public static final int kRearRightEncoderTalonCanId = 59;
 
     // Pigeon 1 CAN ID & Inversion
     public static final int kPigeonCanId = 0;
