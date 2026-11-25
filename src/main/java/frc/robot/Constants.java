@@ -29,7 +29,7 @@ public final class Constants {
     public static final double kFrontLeftChassisAngularOffset = Units.degreesToRadians(52.38);
     public static final double kFrontRightChassisAngularOffset = Units.degreesToRadians(103.271);
     public static final double kBackLeftChassisAngularOffset = Units.degreesToRadians(-60.9375);
-    public static final double kBackRightChassisAngularOffset = Units.degreesToRadians(-7.44);
+    public static final double kBackRightChassisAngularOffset = Units.degreesToRadians(7.44);
 
     // SPARK MAX Driving CAN IDs
     public static final int kFrontLeftDrivingCanId = 1;
